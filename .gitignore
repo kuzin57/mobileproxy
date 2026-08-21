@@ -1,0 +1,9 @@
+.DS_Store
+/cli
+/mobileproxy
+*.apk
+*.aab
+*.app
+*.ipa
+*.xcarchive
+dist/

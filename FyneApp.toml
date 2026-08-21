@@ -1,0 +1,8 @@
+Website = "https://github.com/kuzin57/mobileproxy"
+
+[Details]
+Icon = "Icon.png"
+Name = "Mobile Proxy"
+ID = "com.kuzin57.mobileproxy"
+Version = "0.1.0"
+Build = 1
